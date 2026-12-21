@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sunsitevr-recursive-intelligence"
+version = "0.2.0"
+description = "SunSiteVR Recursive Intelligence: recursive self-improvement subscription service. Proprietary; paid license only."
+license = { text = "Proprietary - see LICENSE" }
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

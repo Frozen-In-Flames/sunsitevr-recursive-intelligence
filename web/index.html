@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SunSiteVR Recursive Intelligence</title>
+<style>body{font-family:system-ui;background:#0b0e14;color:#e6e6e6;max-width:760px;margin:2rem auto;padding:0 1rem}
+input,textarea,button,select{width:100%;margin:.3rem 0;padding:.6rem;border-radius:8px;border:1px solid #333;background:#141a26;color:#e6e6e6}
+button{background:#b34700;border:0;cursor:pointer}pre{white-space:pre-wrap;background:#141a26;padding:1rem;border-radius:8px}
+.small{color:#9aa;font-size:.85rem}</style></head><body>
+<h1>SunSiteVR Recursive Intelligence</h1>
+<p><strong>Recursive Self-Improvement Meets Artificial Super Intelligence.</strong></p>
+<p>The strongest intelligence APIs available, bundled into one subscription.
+You never bring an API key: SunSiteVR operates the provider accounts
+server-side. Independent providers generate, critique, and revise each
+other's work in a recursive improvement loop until the rubric threshold
+is met.</p>
+<p class="small">Proprietary service. Use requires a current paid subscription
+or written license from SunSiteVR LLC. See LICENSE.</p>
+<div id="auth">
+<input id="email" type="email" placeholder="Email">
+<input id="password" type="password" placeholder="Password (10+ characters)">
+<button onclick="register()">Register</button>
+<button onclick="login()">Sign in</button>
+</div>
+<div id="app" hidden>
+<p id="me"></p>
+<select id="plan"><option>starter</option><option>pro</option></select>
+<button onclick="checkout()">Subscribe</button>
+<textarea id="task" rows="4" placeholder="Task for the recursive loop"></textarea>
+<button onclick="run()">Run recursive loop</button>
+<pre id="out"></pre>
+</div>
+<script>
+let token=localStorage.getItem('bundle_token')||'';
+const H=()=>({'Content-Type':'application/json','Authorization':'Bearer '+token});
+async function post(p,b){const r=await fetch(p,{method:'POST',headers:H(),body:JSON.stringify(b)});return[r.status,await r.json()]}
+async function register(){const[s,j]=await post('/auth/register',{email:email.value,password:password.value});out2(s,j)}
+async function login(){const[s,j]=await post('/auth/login',{email:email.value,password:password.value});
+ if(j.token){token=j.token;localStorage.setItem('bundle_token',token);show()}else out2(s,j)}
+async function show(){const r=await fetch('/auth/me',{headers:H()});const j=await r.json();
+ if(r.ok){auth.hidden=true;app.hidden=false;me.textContent=j.email+' — '+(j.subscription?j.subscription.plan+' plan, '+j.subscription.credits+' credits':'no active subscription')}}
+async function checkout(){const[s,j]=await post('/billing/checkout',{plan:plan.value});
+ if(j.checkout_url)location=j.checkout_url;else out.textContent=JSON.stringify(j,null,2)}
+async function run(){const[s,j]=await post('/v1/run',{task:task.value,providers:['meta','microsoft','anthropic','google','openai','amazon','xai']});
+ out.textContent=JSON.stringify(j,null,2);show()}
+function out2(s,j){alert(s+': '+JSON.stringify(j))}
+if(token)show();
+</script></body></html>

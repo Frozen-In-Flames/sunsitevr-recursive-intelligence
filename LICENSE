@@ -1,13 +1,48 @@
-PROPRIETARY LICENSE
+PROPRIETARY LICENSE — SunSiteVR Recursive Intelligence
+Copyright (c) 2026 SunSiteVR LLC and Aries Drake Hilton. All rights reserved.
 
-SunSiteVR Recursive Intelligence
+1. NO LICENSE WITHOUT PAYMENT. No person or organization may use, copy,
+   modify, distribute, sublicense, sell, host, or create derivative works
+   from this software or service, in whole or in part, except under a
+   current, paid, written license or subscription granted by SunSiteVR LLC
+   (the "Licensor"). Access to source code, a repository, a demo, or an
+   evaluation copy does not grant any license.
 
-Copyright (c) 2026 SunSiteVR LLC / RD Labs. All rights reserved.
+2. GRANT. Subject to payment of all applicable subscription or license fees
+   and compliance with this license, the Licensor grants the paying licensee
+   a non-exclusive, non-transferable, non-sublicensable, revocable right to
+   access and use the service for the licensee's own internal or end-user
+   purposes during the paid term, solely through the interfaces the Licensor
+   provides.
 
-This software and its source code are proprietary and confidential.
-No part of this software may be copied, modified, distributed, sublicensed,
-or used in any form or by any means without the prior written permission of
-SunSiteVR LLC / RD Labs.
+3. RESTRICTIONS. The licensee may not: (a) copy, modify, or redistribute the
+   software; (b) reverse engineer, decompile, or extract provider API keys,
+   prompts, orchestration logic, or credentials; (c) resell, pool, share, or
+   sublicense access, accounts, seats, or API capacity; (d) circumvent
+   authentication, subscription, metering, or rate-limit controls; (e) use
+   the service to build a competing bundled-API or recursive-improvement
+   service; or (f) remove proprietary notices.
 
-Viewing this repository does not grant any license or other rights to use,
-copy, modify, or distribute this software.
+4. THIRD-PARTY APIS. Provider APIs (including Meta, Microsoft, Anthropic,
+   Google, OpenAI, Amazon, and xAI services) remain subject to their own terms. This
+   license grants no rights in any provider's API, model, or content, and
+   does not authorize use that a provider's terms prohibit. The Licensor
+   operates provider accounts server-side; licensees receive service output,
+   never provider credentials.
+
+5. OWNERSHIP. The Licensor retains all right, title, and interest in the
+   software, orchestration methods, and service, except provider property
+   and licensee inputs. Feedback may be used by the Licensor without
+   obligation.
+
+6. TERMINATION. Any unpaid, expired, or breaching use terminates the license
+   automatically. On termination the licensee must stop use and delete all
+   copies in its possession.
+
+7. NO WARRANTY; LIABILITY. THE SERVICE IS PROVIDED "AS IS" WITHOUT WARRANTY
+   OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR IS NOT
+   LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES.
+
+8. COMMERCIAL LICENSING. Paid subscriptions and commercial licenses are
+   available only from SunSiteVR LLC through SunSiteVR.com or a written
+   agreement signed by the Licensor. No other channel grants rights.
